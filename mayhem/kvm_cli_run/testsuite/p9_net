@@ -1,0 +1,4 @@
+--9p
+/,root
+-n
+mode=user,trans=mmio,guest_ip=192.168.33.15

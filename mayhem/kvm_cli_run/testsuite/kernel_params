@@ -1,0 +1,6 @@
+-k
+bzImage
+-p
+console=ttyS0
+--loglevel
+debug

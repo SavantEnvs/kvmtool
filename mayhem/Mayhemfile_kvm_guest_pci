@@ -1,0 +1,9 @@
+project: savantenvs/kvmtool
+target: kvm_guest_pci
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kvm_guest_pci/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/kvm_guest_pci @@
+    afl: true
+    timeout: 5

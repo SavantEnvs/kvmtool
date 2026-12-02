@@ -1,0 +1,6 @@
+--virtio-transport
+mmio
+--rng
+--balloon
+--console
+virtio

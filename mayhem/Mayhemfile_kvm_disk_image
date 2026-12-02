@@ -1,0 +1,9 @@
+project: savantenvs/kvmtool
+target: kvm_disk_image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kvm_disk_image/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/kvm_disk_image @@
+    afl: true
+    timeout: 5

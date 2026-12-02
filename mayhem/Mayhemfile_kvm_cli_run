@@ -1,0 +1,9 @@
+project: savantenvs/kvmtool
+target: kvm_cli_run
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kvm_cli_run/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/kvm_cli_run @@
+    afl: true
+    timeout: 5
